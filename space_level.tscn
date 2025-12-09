@@ -1,5 +1,9 @@
-[gd_scene load_steps=2 format=3 uid="uid://vep0a6gan5an"]
+[gd_scene load_steps=3 format=3 uid="uid://vep0a6gan5an"]
 
 [ext_resource type="PackedScene" uid="uid://btkjymc78ap8d" path="res://lessons/space_level.tscn" id="1_dnbn1"]
+[ext_resource type="PackedScene" uid="uid://o1ca06m0k4bk" path="res://health_pack.tscn" id="2_xab06"]
 
 [node name="Level" instance=ExtResource("1_dnbn1")]
+
+[node name="HealthPack" parent="." index="2" instance=ExtResource("2_xab06")]
+position = Vector2(6346.208, 2284.8325)

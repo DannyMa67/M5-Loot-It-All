@@ -1,19 +1,20 @@
-[gd_scene load_steps=4 format=3 uid="uid://o1ca06m0k4bk"]
+[gd_scene load_steps=3 format=3 uid="uid://o1ca06m0k4bk"]
 
 [ext_resource type="Script" uid="uid://24ln0ahcx7f8" path="res://lessons/health_pack.gd" id="1_ht84s"]
-[ext_resource type="Texture2D" uid="uid://dknpi2mq4dhpa" path="res://assets/health_icon.svg" id="2_fh62r"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_nak5q"]
-radius = 1842.4126
+radius = 0.28568608
 
 [node name="HealthPack" type="Area2D"]
+position = Vector2(1.7881393e-07, 1.0000002)
+scale = Vector2(-5.170857, 13.998776)
 script = ExtResource("1_ht84s")
 
 [node name="Sprite2D" type="Sprite2D" parent="."]
-position = Vector2(29, 110)
-scale = Vector2(76.67708, 69.0625)
-texture = ExtResource("2_fh62r")
+position = Vector2(266.41046, 20.318441)
+scale = Vector2(3143.6353, 121.6569)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(10, -4)
+position = Vector2(3.4581102e-08, -0.07143483)
+scale = Vector2(-0.6769372, 0.199012)
 shape = SubResource("CircleShape2D_nak5q")
