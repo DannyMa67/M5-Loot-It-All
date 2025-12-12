@@ -1,10 +1,35 @@
-[gd_scene load_steps=3 format=3 uid="uid://bi7ymil2hqiqe"]
+[gd_scene load_steps=4 format=3 uid="uid://bi7ymil2hqiqe"]
 
 [ext_resource type="PackedScene" uid="uid://djdg6fagrspd0" path="res://gem.tscn" id="1_geugr"]
 [ext_resource type="Texture2D" uid="uid://dknpi2mq4dhpa" path="res://assets/health_icon.svg" id="2_tr1cd"]
 
+[sub_resource type="GDScript" id="GDScript_tr1cd"]
+script/source = "extends Area2D
+
+
+func _ready() -> void:
+	area_entered.connect(_on_area_entered)
+	play_floating_animation()
+
+
+func play_floating_animation() -> void:
+	var tween := create_tween()
+	tween.set_trans(Tween.TRANS_SINE)
+
+	var sprite_2d := get_node('Sprite2D')
+	var position_offset := Vector2(0.0, 4.0)
+	var duration = randf_range(0.8, 1.2)
+	tween.tween_property(sprite_2d, \"position\", position_offset, duration)
+	tween.tween_property(sprite_2d, \"position\",  -1.0 * position_offset, duration)
+	tween.set_loops()
+
+
+func _on_area_entered(area_that_entered: Area2D) -> void:
+	queue_free()
+"
+
 [node name="Healthpack" groups=["healing_item"] instance=ExtResource("1_geugr")]
-collision_layer = 2
+script = SubResource("GDScript_tr1cd")
 
 [node name="Sprite2D" parent="." index="0"]
 scale = Vector2(75, 25)

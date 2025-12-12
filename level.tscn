@@ -10,7 +10,10 @@
 [node name="Gem" parent="." index="2" instance=ExtResource("2_0b4ue")]
 position = Vector2(363, 313.00003)
 
-[node name="Healthpack" parent="." index="3" instance=ExtResource("3_f2txt")]
+[node name="Healthpack" parent="." index="3" groups=["Gem"] instance=ExtResource("3_f2txt")]
 position = Vector2(672, 187)
+collision_layer = 1
 
 [node name="RandomItemPlacer" parent="." index="4" instance=ExtResource("4_0b4ue")]
+
+[connection signal="area_entered" from="Healthpack" to="Healthpack" method="_on_area_entered"]
