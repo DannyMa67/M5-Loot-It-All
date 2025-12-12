@@ -18,10 +18,6 @@ config/icon="res://icon.png"
 [autoload]
 
 UITestPanel="*res://addons/gdpractice/tester/ui_test_panel.tscn"
-<<<<<<< HEAD
-=======
-Metadata="*res://addons/gdpractice/practice_solutions/metadata.gd"
->>>>>>> 9f6a2927181c116be0b0cb9cfe7d9464c3f569f0
 
 [display]
 
