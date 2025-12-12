@@ -11,13 +11,17 @@ config_version=5
 [application]
 
 config/name="M05. Loot it All (Workbook)"
-run/main_scene="res://lessons/space_level.tscn"
+run/main_scene="res://assets/background/space_level.tscn"
 config/features=PackedStringArray("4.5", "Forward Plus")
 config/icon="res://icon.png"
 
 [autoload]
 
 UITestPanel="*res://addons/gdpractice/tester/ui_test_panel.tscn"
+<<<<<<< HEAD
+=======
+Metadata="*res://addons/gdpractice/practice_solutions/metadata.gd"
+>>>>>>> 9f6a2927181c116be0b0cb9cfe7d9464c3f569f0
 
 [display]
 

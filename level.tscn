@@ -1,0 +1,13 @@
+[gd_scene load_steps=4 format=3 uid="uid://dm45v67scdvfg"]
+
+[ext_resource type="PackedScene" uid="uid://btkjymc78ap8d" path="res://assets/background/space_level.tscn" id="1_oi3di"]
+[ext_resource type="PackedScene" uid="uid://djdg6fagrspd0" path="res://gem.tscn" id="2_0b4ue"]
+[ext_resource type="PackedScene" uid="uid://bi7ymil2hqiqe" path="res://healthpack.tscn" id="3_f2txt"]
+
+[node name="Level" instance=ExtResource("1_oi3di")]
+
+[node name="Gem" parent="." index="2" instance=ExtResource("2_0b4ue")]
+position = Vector2(363, 313.00003)
+
+[node name="Healthpack" parent="." index="3" instance=ExtResource("3_f2txt")]
+position = Vector2(672, 187)
